@@ -18,7 +18,7 @@
 
 ## About
 
-I am Anthony Horton, Founder & CEO of **NerdMan LLC**, a veteran-owned AI consulting and software studio in West Allis, Wisconsin. I help organizations put practical AI to work through workflow audits, AI strategy, agentic and MCP-based systems, private AI builds, and clean, fast websites for small businesses.
+I am Anthony Horton, Founder & CEO of **NerdMan LLC**, a veteran-owned AI consulting and software studio in West Allis, Wisconsin. I help organizations put practical AI to work through workflow audits, AI strategy, agentic (AI that can carry out multi-step tasks for you) and MCP-based systems (MCP is the Model Context Protocol, the standard way AI connects to your tools and data), private AI builds, and clean, fast websites for small businesses.
 
 My approach is simple: listen first, scope clearly, build carefully, and stay accountable from the first conversation through handoff.
 
@@ -37,7 +37,7 @@ My approach is simple: listen first, scope clearly, build carefully, and stay ac
 **Software Products**
 - **NerdMan PC Tune-Up Pro:** a Windows utility that finds junk and leftover files, shows startup and background apps, and runs a plain-language health check, with the user in control of every change.
 - **NerdMan PC Tune-Up for Android:** coming soon, currently in Google Play closed testing.
-- **NerdMan SOLO** and **Leanoria A.I.:** coming next.
+- **NerdMan SOLO** and **Leanoria AI:** coming next.
 
 Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 
@@ -45,7 +45,7 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 
 | Project | Description | Link |
 | --- | --- | --- |
-| **NerdMan Sovereign AI Command Center** | A public, zero-login command center showcasing NerdMan's approach to sovereign, locally controlled AI operations. | [nerdmanai.com/command-center](https://nerdmanai.com/command-center) |
+| **NerdMan Sovereign AI Command Center** | A public, zero-login command center showcasing NerdMan's approach to sovereign AI (AI you own and run on your own systems), controlled locally. | [nerdmanai.com/command-center](https://nerdmanai.com/command-center) |
 | **NerdMan LLC Website** | The company site for AI Workflow & Agentic Consulting and NerdMan Web Services, built and deployed on Cloudflare Pages. | [nerdmanai.com](https://nerdmanai.com) |
 | **NerdMan PC Tune-Up for Android** | A Kotlin and Jetpack Compose Android app, currently in Google Play closed testing. Coming soon. | Coming soon |
 | **NerdManLLC on Hugging Face** | NerdMan's Hugging Face organization, with an organization card and public collections. | [huggingface.co/NerdManLLC](https://huggingface.co/NerdManLLC) |
@@ -86,7 +86,7 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 ## Military Service
 
 - **U.S. Navy**, 1992–1996.
-- **U.S. Army National Guard**, 2004–2015: commissioned as a Second Lieutenant in 2004 and separated as a First Lieutenant, serving as Company Executive Officer, 340th Forward Support Battalion.
+- **Officer, U.S. Army National Guard, 2004–2015 (1st Lieutenant)**.
 
 ## Connect
 
