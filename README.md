@@ -1,0 +1,105 @@
+<div align="center">
+
+# Anthony Horton
+
+### Founder & CEO, NerdMan LLC
+
+**Veteran-Owned AI Consulting & Software · West Allis, Wisconsin**
+
+[![Website](https://img.shields.io/badge/Website-nerdmanai.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nerdmanai.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anthony%20Horton-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthony-horton-024689457/)
+[![X](https://img.shields.io/badge/X-@NerdManLLC-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NerdManLLC)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-NerdManLLC-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/NerdManLLC)
+[![Email](https://img.shields.io/badge/Email-hello%40nerdmanai.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@nerdmanai.com)
+
+</div>
+
+---
+
+## About
+
+I am Anthony Horton, Founder & CEO of **NerdMan LLC**, a veteran-owned AI consulting and software studio in West Allis, Wisconsin. I help organizations put practical AI to work through workflow audits, AI strategy, agentic and MCP-based systems, private AI builds, and clean, fast websites for small businesses.
+
+My approach is simple: listen first, scope clearly, build carefully, and stay accountable from the first conversation through handoff.
+
+## What NerdMan LLC Builds and Delivers
+
+**AI Workflow & Agentic Consulting**
+- **Workflow Audit:** a focused review of one workflow, with the top opportunities for private AI and a recommended next step.
+- **Strategy Session:** a working session that turns business goals into a prioritized AI plan a team can act on.
+- **AI Readiness:** mapping the work, the tools, and the first agentic or MCP opportunities worth pursuing.
+- **Private AI Sprint:** designing, building, and handing off a working agentic workflow a team can run.
+- **Fractional AI Partner:** ongoing AI systems leadership, reviews, and delivery support.
+
+**NerdMan Web Services**
+- Clear, fast, mobile-friendly websites for Milwaukee-area small businesses, with one point of contact from start to finish.
+
+**Software Products**
+- **NerdMan PC Tune-Up Pro:** a Windows utility that finds junk and leftover files, shows startup and background apps, and runs a plain-language health check, with the user in control of every change.
+- **NerdMan PC Tune-Up for Android:** coming soon, currently in Google Play closed testing.
+- **NerdMan SOLO** and **Leanoria A.I.:** coming next.
+
+Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
+
+## Featured Live Work
+
+| Project | Description | Link |
+| --- | --- | --- |
+| **NerdMan Sovereign AI Command Center** | A public, zero-login command center showcasing NerdMan's approach to sovereign, locally controlled AI operations. | [nerdmanai.com/command-center](https://nerdmanai.com/command-center) |
+| **NerdMan LLC Website** | The company site for AI Workflow & Agentic Consulting and NerdMan Web Services, built and deployed on Cloudflare Pages. | [nerdmanai.com](https://nerdmanai.com) |
+| **NerdMan PC Tune-Up for Android** | A Kotlin and Jetpack Compose Android app, currently in Google Play closed testing. Coming soon. | Coming soon |
+| **NerdManLLC on Hugging Face** | NerdMan's Hugging Face organization, with an organization card and public collections. | [huggingface.co/NerdManLLC](https://huggingface.co/NerdManLLC) |
+
+## Technology Stack
+
+**AI & Machine Learning**
+
+![AI/ML](https://img.shields.io/badge/AI%20%2F%20ML-1F2937?style=flat-square&logo=openai&logoColor=white)
+![AMD ROCm](https://img.shields.io/badge/AMD%20ROCm-ED1C24?style=flat-square&logo=amd&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![MCP](https://img.shields.io/badge/MCP%20%26%20Agentic%20Workflows-6E56CF?style=flat-square)
+
+**Mobile & Software**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Cloud, Web & Business Platforms**
+
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Power Platform](https://img.shields.io/badge/Microsoft%20Power%20Platform-742774?style=flat-square&logo=powerapps&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## Certifications
+
+- **50 certifications** in total, listed on [LinkedIn](https://www.linkedin.com/in/anthony-horton-024689457/).
+- Led by the **AMD ROCm Certified Associate** credential and a block of **30 AMD AI Academy certifications**.
+- Followed by **IBM SkillsBuild** certifications and additional credentials from **Cisco**, **AWS**, and others.
+
+## Military Service
+
+- **U.S. Navy**, 1992–1996.
+- **U.S. Army National Guard**, 2004–2015: commissioned as a Second Lieutenant in 2004 and separated as a First Lieutenant, serving as Company Executive Officer, 340th Forward Support Battalion.
+
+## Connect
+
+| Channel | Link |
+| --- | --- |
+| Website | [nerdmanai.com](https://nerdmanai.com) |
+| Email | [hello@nerdmanai.com](mailto:hello@nerdmanai.com) |
+| LinkedIn | [linkedin.com/in/anthony-horton-024689457](https://www.linkedin.com/in/anthony-horton-024689457/) |
+| X | [@NerdManLLC](https://x.com/NerdManLLC) |
+| Hugging Face | [huggingface.co/NerdManLLC](https://huggingface.co/NerdManLLC) |
+
+<div align="center">
+
+*Veteran-owned · West Allis, Wisconsin · Open to consulting engagements and partnerships.*
+
+</div>
