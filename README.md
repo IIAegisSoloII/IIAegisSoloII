@@ -86,7 +86,7 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 ## Military Service
 
 - **U.S. Navy**, 1992–1996.
-- **Officer, U.S. Army National Guard, 2004–2015 (1st Lieutenant)**.
+- **Signal Officer, U.S. Army National Guard, 2004–2015 (1st Lieutenant)**.
 
 ## Connect
 
