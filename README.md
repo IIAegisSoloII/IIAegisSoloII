@@ -80,7 +80,7 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 ## Certifications
 
 - **50 certifications** in total, listed on [LinkedIn](https://www.linkedin.com/in/anthony-horton-024689457/).
-- Led by the **AMD ROCm Certified Associate** credential and a block of **30 AMD AI Academy certifications**.
+- Led by the **AMD ROCm Certified Associate** credential and a block of **34 AMD AI Academy courses (34 of 34 complete)**.
 - Followed by **IBM SkillsBuild** certifications and additional credentials from **Cisco**, **AWS**, and others.
 
 ## Military Service
