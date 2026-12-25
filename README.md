@@ -4,9 +4,10 @@
 
 ### Founder & CEO, NerdMan LLC
 
-**Veteran-Owned AI Consulting & Software · West Allis, Wisconsin**
+**Owned AI for Companies & Cities · Veteran-Owned · West Allis, Wisconsin**
 
 [![Website](https://img.shields.io/badge/Website-nerdmanai.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nerdmanai.com)
+[![Business Plan](https://img.shields.io/badge/Business%20Plan-Investors-D4AF37?style=for-the-badge)](https://nerdmanai.com/investors)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anthony%20Horton-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthony-horton-024689457/)
 [![X](https://img.shields.io/badge/X-@NerdManLLC-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NerdManLLC)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-NerdManLLC-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/NerdManLLC)
@@ -18,7 +19,9 @@
 
 ## About
 
-I am Anthony Horton, Founder & CEO of **NerdMan LLC**, a veteran-owned AI consulting and software studio in West Allis, Wisconsin. I help organizations put practical AI to work through workflow audits, AI strategy, agentic (AI that can carry out multi-step tasks for you) and MCP-based systems (MCP is the Model Context Protocol, the standard way AI connects to your tools and data), private AI builds, and clean, fast websites for small businesses.
+I am Anthony Horton, Founder & CEO of **NerdMan LLC**, a veteran-owned AI consulting and software company in West Allis, Wisconsin. **NerdMan LLC builds owned AI for companies and cities: private AI they own and run, so their teams get more work done, faster, for less, and stop paying AI rent.**
+
+I help organizations put practical AI to work through workflow audits, AI strategy, agentic (AI that can carry out multi-step tasks for you) and MCP-based systems (MCP is the Model Context Protocol, the standard way AI connects to your tools and data), private AI builds, and clean, fast websites for small businesses.
 
 My approach is simple: listen first, scope clearly, build carefully, and stay accountable from the first conversation through handoff.
 
@@ -32,7 +35,7 @@ My approach is simple: listen first, scope clearly, build carefully, and stay ac
 - **Fractional AI Partner:** ongoing AI systems leadership, reviews, and delivery support.
 
 **NerdMan Web Services**
-- Clear, fast, mobile-friendly websites for Milwaukee-area small businesses, with one point of contact from start to finish.
+- Clear, fast, mobile-friendly websites for small businesses in West Allis and the Milwaukee area, with one point of contact from start to finish.
 
 **Software Products**
 - **NerdMan PC Tune-Up Pro:** a Windows utility that finds junk and leftover files, shows startup and background apps, and runs a plain-language health check, with the user in control of every change.
@@ -45,8 +48,8 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 
 | Project | Description | Link |
 | --- | --- | --- |
-| **NerdMan Sovereign AI Command Center** | A public, zero-login command center showcasing NerdMan's approach to sovereign AI (AI you own and run on your own systems), controlled locally. | [nerdmanai.com/command-center](https://nerdmanai.com/command-center) |
-| **NerdMan LLC Website** | The company site for AI Workflow & Agentic Consulting and NerdMan Web Services, built and deployed on Cloudflare Pages. | [nerdmanai.com](https://nerdmanai.com) |
+| **NerdMan Sovereign AI Command Center** | A public, zero-login command center showcasing NerdMan's approach to owned AI, also called sovereign AI (AI you own and run on your own systems), controlled locally. | [nerdmanai.com/command-center](https://nerdmanai.com/command-center) |
+| **NerdMan LLC Website** | The company site for owned AI, AI Workflow & Agentic Consulting, and NerdMan Web Services, built and deployed on Cloudflare Pages. | [nerdmanai.com](https://nerdmanai.com) |
 | **NerdMan PC Tune-Up for Android** | A Kotlin and Jetpack Compose Android app, currently in Google Play closed testing. Coming soon. | Coming soon |
 | **NerdManLLC on Hugging Face** | NerdMan's Hugging Face organization, with an organization card and public collections. | [huggingface.co/NerdManLLC](https://huggingface.co/NerdManLLC) |
 
@@ -93,6 +96,7 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 | Channel | Link |
 | --- | --- |
 | Website | [nerdmanai.com](https://nerdmanai.com) |
+| Business Plan (Investors) | [nerdmanai.com/investors](https://nerdmanai.com/investors) |
 | Email | [hello@nerdmanai.com](mailto:hello@nerdmanai.com) |
 | LinkedIn | [linkedin.com/in/anthony-horton-024689457](https://www.linkedin.com/in/anthony-horton-024689457/) |
 | X | [@NerdManLLC](https://x.com/NerdManLLC) |
@@ -100,6 +104,6 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 
 <div align="center">
 
-*Veteran-owned · West Allis, Wisconsin · Open to consulting engagements and partnerships.*
+*Owned AI. Stop paying AI rent. · Veteran-owned · West Allis, Wisconsin · Open to consulting engagements and partnerships.*
 
 </div>
