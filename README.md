@@ -80,16 +80,16 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Certifications
+## Leadership & Credentials
 
-- **50 certifications** in total, listed on [LinkedIn](https://www.linkedin.com/in/anthony-horton-024689457/).
-- Led by the **AMD ROCm Certified Associate** credential and a block of **34 AMD AI Academy courses (34 of 34 complete)**.
-- Followed by **IBM SkillsBuild** certifications and additional credentials from **Cisco**, **AWS**, and others.
-
-## Military Service
-
-- **U.S. Navy**, 1992–1996.
-- **Signal Officer, U.S. Army National Guard, 2004–2015 (1st Lieutenant)**.
+- **Founder & CEO, NerdMan LLC** (West Allis, WI) — Veteran-owned AI consulting and software company building owned AI for companies and cities: private AI organizations own and run so their teams get more work done, faster, for less, and stop paying AI rent.
+- **Military Service:** U.S. Navy veteran (1992–1996) and Signal Officer, U.S. Army National Guard, 2004–2015 (1st Lieutenant) — rose from enlisted E-5 Sergeant to commissioned O-2 First Lieutenant via Army ROTC at Cal Poly San Luis Obispo, serving as a 91A Ordnance Officer before branching into 25A Signal Officer via the Signal Captains Career Course at Fort Gordon, Georgia.
+- **Verified Technical & Founder Credentials (52+):**
+  - **AMD:** ROCm Certified Associate & Level 7 Champion (34/34 AMD AI Academy courses at 100%)
+  - **Cisco Networking Academy:** [Python Essentials 1](https://www.credly.com/badges/7dee5862-5dd7-4ac7-92d4-45c37121a4e3) (94% Final Exam; Cert ID \`7233de0e-4242-4932-b0b3-6b151fdb7332\`) & [Introduction to Modern AI](https://www.credly.com/badges/2a8d9db2-a390-47d7-91c9-a6ee8042608f/public_url)
+  - **Kaggle:** [Python Certificate](https://www.kaggle.com/learn/certification/anthonyhorton/python)
+  - **IBM SkillsBuild (6 Credly badges), Anthropic Claude Academy (6 badges), AWS Knowledge (6 Credly badges), Hugging Face (2 certificates), Jobescape Claude in Practice Platinum (ID \`841915319786\`), and Warrior Rising (Warrior University & SDVET LaunchPoint)**
+  - Public badge profile: [credly.com/users/anthony-horton-ai](https://www.credly.com/users/anthony-horton-ai)
 
 ## Connect
 
