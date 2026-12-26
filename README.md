@@ -40,7 +40,7 @@ My approach is simple: listen first, scope clearly, build carefully, and stay ac
 **Software Products**
 - **NerdMan PC Tune-Up Pro:** a Windows utility that finds junk and leftover files, shows startup and background apps, and runs a plain-language health check, with the user in control of every change.
 - **NerdMan PC Tune-Up for Android:** coming soon, currently in Google Play closed testing.
-- **NerdMan SOLO** and **Leanoria AI:** coming next.
+- **NerdMan SOLO** and **Leanoria Mobile** (player-first mobile action-RPG): coming next.
 
 Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 
@@ -101,6 +101,8 @@ Service details and pricing: [nerdmanai.com](https://nerdmanai.com)
 | LinkedIn | [linkedin.com/in/anthony-horton-024689457](https://www.linkedin.com/in/anthony-horton-024689457/) |
 | X | [@NerdManLLC](https://x.com/NerdManLLC) |
 | Hugging Face | [huggingface.co/NerdManLLC](https://huggingface.co/NerdManLLC) |
+| Grok Bot ($500 Credit) | [Get $500 in Grok Bot credit](https://grok.com/refer/bot?code=D54QQZH5D8PD) |
+
 
 <div align="center">
 
